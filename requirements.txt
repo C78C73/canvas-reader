@@ -1,0 +1,7 @@
+pillow
+pytesseract
+pyautogui
+# Optional local model runtimes (install only if you plan to use them):
+llama-cpp-python  # optional, for local Llama/ggml models
+gpt4all           # optional, for GPT4All local models
+openai            # optional, for cloud AI (OpenAI API)
